@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T14:06:09.946Z",
+  "generated_at": "2026-12-24T15:09:02.797Z",
   "items": {
     "problem:83": {
       "kind": "problem",
@@ -87,6 +87,17 @@
       "path": "math/0011-determinants-and-trace",
       "first_solved_at": "2026-12-24T14:06:08.629Z",
       "last_pushed_at": "2026-12-24T14:06:08.629Z"
+    },
+    "math:30": {
+      "kind": "math",
+      "id": "30",
+      "title": "ML Workflow Basics",
+      "difficulty": "easy",
+      "category": "Supervised learning setup",
+      "url": "https://www.deep-ml.com/math-problems/30",
+      "path": "math/0030-ml-workflow-basics",
+      "first_solved_at": "2026-12-24T15:09:01.578Z",
+      "last_pushed_at": "2026-12-24T15:09:01.578Z"
     }
   }
 }
