@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**9** solved · 4 problems · 0 labs · 4 math · 1 intuition
+**10** solved · 4 problems · 0 labs · 5 math · 1 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -21,6 +21,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
+| [Derivatives and Gradients](https://www.deep-ml.com/math-problems/1) | easy | 2026-12-24 | [solution](math/0001-derivatives-and-gradients) |
 | [ML Workflow Basics](https://www.deep-ml.com/math-problems/30) | easy | 2026-12-24 | [solution](math/0030-ml-workflow-basics) |
 | [Determinants and Trace](https://www.deep-ml.com/math-problems/11) | medium | 2026-12-24 | [solution](math/0011-determinants-and-trace) |
 | [Inverse and Rank](https://www.deep-ml.com/math-problems/12) | medium | 2026-12-24 | [solution](math/0012-inverse-and-rank) |
